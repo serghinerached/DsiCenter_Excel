@@ -27,7 +27,6 @@ function App() {
         <Route path="/Guides/KarticlesMessages/:id" element={<GuideKarticlesMessagesComponent/>} />
         <Route path="/Guides/IncidentsExamples" element={<GuideIncidentsExamplesComponent />} />
         <Route path="/Guides/IncidentsExamplesMessages/:id" element={<GuideIncidentsExamplesMessagesComponent />} />
-
       </Routes>
     </Router>
   );
