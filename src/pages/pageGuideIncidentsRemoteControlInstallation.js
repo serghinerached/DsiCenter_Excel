@@ -100,11 +100,11 @@ function DivPageGuideIncidentsRemoteControlInstallation() {
                     <polygon points="445,183 555,203 445,233 335,203" fill={"orange"} />
                     <text x="445" y="210" textAnchor="middle" fill="black">Airbus installation ?</text>
 
-                    x<line x1="445" y1="233" x2="445" y2="253" stroke="black" markerEnd="url(#arrow)" />
-                    xx<rect x="415" y="255" width="60" height="40" fill="cyan" stroke="black" />
-                    xx<text x="445" y="279" textAnchor="middle" fill="black" style={{ cursor: "pointer" }} onClick={(e) => setForm((prev) => ({ ...prev, open:true,nameMessage: "Msg 1C" }))}>Msg 1C</text>
+                    <line x1="445" y1="233" x2="445" y2="253" stroke="black" markerEnd="url(#arrow)" />
+                    <rect x="415" y="255" width="60" height="40" fill="cyan" stroke="black" />
+                    <text x="445" y="279" textAnchor="middle" fill="black" style={{ cursor: "pointer" }} onClick={(e) => setForm((prev) => ({ ...prev, open:true,nameMessage: "Msg 1C" }))}>Msg 1C</text>
                    
-                    x<line x1="445" y1="295" x2="445" y2="315" stroke="black" markerEnd="url(#arrow)" />
+                    <line x1="445" y1="295" x2="445" y2="315" stroke="black" markerEnd="url(#arrow)" />
                     <polygon points="445,315 535,333 445,359 355,333" fill={"orange"} />
                     <text x="445" y="340" textAnchor="middle" fill="black">Admin rights ?</text>
 

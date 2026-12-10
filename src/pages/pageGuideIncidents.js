@@ -8,7 +8,7 @@ import DivPageGuideIncidentsRemoteControlInstallation from './pageGuideIncidents
 import DivPageGuideIncidentsRemoteControlIssue from './pageGuideIncidentsRemoteControlIssue';
 import DivPageGuideIncidentsVSCodeInstallation from './pageGuideIncidentsVSCodeInstallation';
 import DivPageGuideIncidentsScadeLicense from './pageGuideIncidentsScadeLicense';
-
+import DivPageGuideIncidentsVisualCPlus from './pageGuideIncidentsVisualCPlus';
 
 function DivPageGuideIncidents() {
   const [draftMode, setDraftMode] = useState("");
@@ -17,7 +17,7 @@ function DivPageGuideIncidents() {
   const [selectedMode, setSelectedMode] = useState("");
   const [selectedTypeIssue, setSelectedTypeIssue] = useState("");
 
-  const tabLibMode = ["Free", "Pull User", "Remote Control","Visual studio code","Scade License","PSIM 2022","Visual C++"];
+  const tabLibMode = ["Free", "Pull User", "Remote Control","Visual studio code","Scade License","Visual C++","PSIM 2022"];
   const tabTypeIssue = ["Installation/Uninstallation", "Issue"];
 
   // Mise à jour provisoire
@@ -101,14 +101,14 @@ function DivPageGuideIncidents() {
         <DivPageGuideIncidentsScadeLicense />
       )}
 
-       {selectedMode === "PSIM 2022" && selectedTypeIssue === "Installation/Uninstallation" && 
+       {selectedMode === "PSIM 2022" && (selectedTypeIssue === "Installation/Uninstallation" || selectedTypeIssue === "Issue") && 
       (
         <DivPageGuideIncidentsVSCodeInstallation />
       )}
 
-       {selectedMode === "Visual C++" && selectedTypeIssue === "Installation/Uninstallation" && 
+       {selectedMode === "Visual C++" && (selectedTypeIssue === "Installation/Uninstallation" || selectedTypeIssue === "Issue") && 
       (
-        <DivPageGuideIncidentsVSCodeInstallation />
+        <DivPageGuideIncidentsVisualCPlus />
       )}
 
     </div>
